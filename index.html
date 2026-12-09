@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welkom tot mijn forum</h1>
+    </header>
+    <main>
+        <form action="javascript:verstuurFormulier();" method="post">
+            <input type="hidden" name="mijn_email" value="41587@ma-web.nl">
+
+            <label for="voornaam">Voornaam:</label>
+            <input type="text" name="voornaam" placeholder="Vul hier uw voornaam in..." required>
+            <label for="achternaam">Achternaam:</label>
+            <input type="text" name="achternaam" placeholder="Vul hier uw achternaam in..." required>
+            <label for="klas">Klas</label>
+            <input type="text" name="klas" placeholder="Vul hier uw klas in..." required>
+            <hr>
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="Vul hier uw email in..." required>
+            <hr>
+            <label for="bericht">Bericht:</label>
+            <textarea name="bericht" placeholder="Vul hier uw bericht in..." required></textarea>
+            <hr>
+            <button type="submit" id="verstuur">Verstuur</button>
+            <button type="reset" id="annuleer">Annuleer</button>
+        </form>
+    </main>
+
+    <button id="darkmode" onclick="DarkMode()">Dark Mode</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
